@@ -1,0 +1,23 @@
+# Quarto render outputs and cache
+*.html
+*_files/
+*_cache/
+.quarto/
+
+# R environment & user files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project cache
+analysis_cache/
+
